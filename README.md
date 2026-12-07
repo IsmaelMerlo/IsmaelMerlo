@@ -13,7 +13,7 @@
 
 ### ⚙️ What I'm Building
 
-* **Shadead** — Psychological horror game focused on procedural environments, narrative, and puzzles in **Godot Engine**.
+* **Shadead** — A Survival Horror game focused on Immersive Simulation in a Sandbox world in **Godot Engine**.
 * **GDExtension Plugin** — Building a high-performance C++ plugin for Godot to drive *Shadead*'s core systems.
 * **3D & Audio** — Crafting eerie models in **Blender** and creepy atmospheric OST/SFX in **LMMS**.
 * **Others** — I like to do varied **experiments** from time to time focusing on a **pressure-free** workflow.
@@ -22,7 +22,7 @@
 
 ### 🛠️ Techs  
 
-#### Languages i use  
+#### Languages ​​I prefer to use
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 
